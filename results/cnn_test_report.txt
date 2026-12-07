@@ -1,0 +1,14 @@
+                           precision    recall  f1-score   support
+
+                 clarinet     0.4798    0.5683    0.5203       732
+distorted electric guitar     0.6178    0.9445    0.7470       955
+            female singer     0.8126    0.9343    0.8692      1142
+                    flute     0.9297    0.6135    0.7392      3167
+                    piano     0.8748    0.9966    0.9317      2609
+          tenor saxophone     0.4818    0.2031    0.2857       325
+                  trumpet     0.9836    0.5911    0.7385       406
+                   violin     0.8370    0.9100    0.8720      2900
+
+                 accuracy                         0.8069     12236
+                macro avg     0.7521    0.7202    0.7130     12236
+             weighted avg     0.8237    0.8069    0.7993     12236

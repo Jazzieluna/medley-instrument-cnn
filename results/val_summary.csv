@@ -1,0 +1,5 @@
+,val_f1_macro,val_f1_macro,val_acc,val_acc
+,mean,std,mean,std
+variante,,,,
+sin_aug,0.7977,0.0211,0.8952,0.0054
+specaugment,0.7891,0.003,0.888,0.0105
