@@ -4,4 +4,4 @@ __pycache__/
 *.pyc
 .venv/
 venv/
-.ipynb_checkpoints/
+.ipynb_checkpoints/listening/
