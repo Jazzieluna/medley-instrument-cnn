@@ -144,4 +144,4 @@ Lostanlen, V., Cella, C.-E., Bittner, R., & Essid, S. (2019). *Medley-solos-DB: 
 
 ## Autor
 
-**Jassiel Luna Cantu** — Ingeniería en Inteligencia Artificial, UPIIT-IPN.
+**Jassiel Luna Cantu y André Michel Marín Espinoza** — Ingeniería en Inteligencia Artificial, UPIIT-IPN.
